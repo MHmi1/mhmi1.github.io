@@ -1,7 +1,6 @@
 {
   "email": "Mohsen.hamiii@gmail.com",
   "location": "Istanbul, Türkiye",
-  "cv": "/CV/Mohsen_Hami_CV_Dec2026_v3.pdf",
   "socialMedias": [
     {
       "key": "email",
@@ -22,11 +21,6 @@
       "key": "linkedin",
       "label": "LinkedIn",
       "link": "https://www.linkedin.com/in/mohsen-hami/"
-    },
-    {
-      "key": "cv",
-      "label": "CV (PDF)",
-      "link": "/CV/Mohsen_Hami_CV_Dec2026_v3.pdf"
     }
   ]
 }

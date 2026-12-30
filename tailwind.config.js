@@ -9,32 +9,49 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', "system-ui", "-apple-system", "sans-serif"],
+        sans: ['"IBM Plex Sans"', "system-ui", "-apple-system", "sans-serif"],
         serif: ['"Newsreader"', "Georgia", "serif"],
-        mono: ['"JetBrains Mono"', "ui-monospace", "SFMono-Regular", "monospace"],
+        mono: ['"IBM Plex Mono"', "ui-monospace", "SFMono-Regular", "monospace"],
       },
       colors: {
-        navy: {
-          50: "#F0F5FA",
-          100: "#DCE6F2",
-          200: "#B8CEE5",
-          300: "#8EB1D5",
-          400: "#4F83B1",
-          500: "#1D5B82",
-          600: "#184D71",
-          700: "#144061",
-          800: "#0F2A4A",
-          900: "#091B33",
+        paper: {
+          DEFAULT: "#F9F7F2",
+          alt: "#F1EDE4",
+          card: "#FDFCFA",
         },
-        surface: {
-          light: "#FAFBFD",
-          dark: "#0B1120",
-          cardDark: "#111827",
+        obsidian: {
+          DEFAULT: "#0B1219",
+          alt: "#111B25",
+          elevated: "#15222E",
+        },
+        ink: {
+          DEFAULT: "#14181F",
+          muted: "#4F5763",
+          subtle: "#78808C",
+          dark: "#F0EEE9",
+          darkMuted: "#A5B0BD",
+          darkSubtle: "#707E8E",
+        },
+        rule: {
+          DEFAULT: "#E3DDD2",
+          strong: "#CFC7B9",
+          dark: "#1E2B38",
+          darkStrong: "#2B3C4E",
+        },
+        copper: {
+          DEFAULT: "#A8582A",
+          hover: "#88431C",
+          light: "#D98D54",
+          soft: "#F5EAE2",
+        },
+        slateAccent: {
+          DEFAULT: "#18455A",
+          dark: "#77B1C9",
         },
       },
       boxShadow: {
-        soft: "0 1px 2px rgba(15, 42, 74, 0.04), 0 8px 24px -12px rgba(15, 42, 74, 0.12)",
-        card: "0 2px 10px -2px rgba(15, 42, 74, 0.06), 0 12px 32px -16px rgba(15, 42, 74, 0.14)",
+        book: "0 14px 32px -12px rgba(11, 18, 25, 0.38), 0 2px 6px rgba(11, 18, 25, 0.14)",
+        editorial: "0 1px 2px rgba(20, 24, 31, 0.05)",
       },
     },
   },

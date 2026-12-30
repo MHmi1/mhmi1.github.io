@@ -1,85 +1,103 @@
-import { FiAward, FiExternalLink, FiCheckCircle } from "react-icons/fi";
+"use client";
+
+import { useState } from "react";
+import { FiArrowUpRight, FiChevronDown, FiChevronUp } from "react-icons/fi";
 
 export default function HonorsAwards({ awards = [], certifications = [] }) {
+  const [certsOpen, setCertsOpen] = useState(false);
+
   return (
     <section
       id="HonorsSection"
-      className="py-16 sm:py-20 bg-white dark:bg-[#0E1629] border-b border-slate-200/80 dark:border-slate-800/80 scroll-mt-16"
+      className="py-14 sm:py-16 border-t border-rule dark:border-rule-dark scroll-mt-16 lg:scroll-mt-6"
     >
-      <div className="max-w-6xl mx-auto px-5 sm:px-8">
-        <div className="grid lg:grid-cols-12 gap-10">
-          {/* Left 7 cols: Honors & Awards */}
-          <div className="lg:col-span-7">
-            <p className="section-kicker">Recognition</p>
-            <h2 className="section-heading mb-6">Honors, Grants &amp; Awards</h2>
+      <div className="section-header">
+        <span className="section-index">06</span>
+        <h2 className="section-title">Honors, Grants &amp; Credentials</h2>
+      </div>
 
-            <div className="space-y-3">
-              {awards.map((award, idx) => (
-                <div
-                  key={idx}
-                  className="p-4 rounded-xl bg-[#FAFBFD] dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 flex gap-3.5 items-start"
-                >
-                  <div className="shrink-0 mt-0.5">
-                    <span className="inline-block font-mono text-[11px] font-bold px-2 py-0.5 rounded bg-navy-800 text-white dark:bg-sky-500/20 dark:text-sky-300 dark:border dark:border-sky-500/30 min-w-[74px] text-center">
-                      {award.date}
-                    </span>
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <h3 className="font-semibold text-sm sm:text-[15px] text-navy-800 dark:text-white leading-snug">
-                      {award.title}
-                    </h3>
-                    <p className="text-xs font-medium text-navy-500 dark:text-sky-400 mt-0.5">
-                      {award.org}
-                    </p>
-                    <p className="text-xs sm:text-[13px] text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-                      {award.detail}
-                    </p>
-                  </div>
-                </div>
-              ))}
+      {/* Honors & Grants Ledger */}
+      <div className="divide-y divide-rule/80 dark:divide-rule-dark/80">
+        {awards.map((award, idx) => (
+          <div
+            key={idx}
+            className="py-3.5 first:pt-0 last:pb-0 grid sm:grid-cols-12 gap-0.5 sm:gap-5 items-baseline"
+          >
+            <span className="sm:col-span-2 font-mono text-xs text-copper dark:text-copper-light tabular-nums-mono">
+              {award.date}
+            </span>
+            <div className="sm:col-span-10">
+              <h3 className="text-[14.5px] font-medium text-ink dark:text-ink-dark leading-snug">
+                {award.title}
+                <span className="font-normal text-ink-subtle dark:text-ink-darkSubtle">
+                  {" "}
+                  — {award.org}
+                </span>
+              </h3>
+              <p className="text-[13px] text-ink-muted dark:text-ink-darkMuted mt-0.5">
+                {award.detail}
+              </p>
             </div>
           </div>
+        ))}
+      </div>
 
-          {/* Right 5 cols: Verified Certifications */}
-          <div className="lg:col-span-5">
-            <p className="section-kicker">Continuous Learning</p>
-            <h2 className="section-heading mb-6">Verified Certifications</h2>
+      {/* Discreet Collapsible Verified Certifications */}
+      {certifications.length > 0 && (
+        <div className="mt-9 pt-6 border-t border-rule dark:border-rule-dark">
+          <button
+            type="button"
+            onClick={() => setCertsOpen((v) => !v)}
+            className="w-full flex items-center justify-between text-left group"
+          >
+            <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-subtle dark:text-ink-darkSubtle group-hover:text-ink dark:group-hover:text-ink-dark transition-colors">
+              Verified Technical Certifications ({certifications.length} · DeepLearning.AI, UW, IBM)
+            </span>
+            <span className="inline-flex items-center gap-1 font-mono text-xs text-copper dark:text-copper-light">
+              {certsOpen ? (
+                <>
+                  Hide <FiChevronUp className="w-3.5 h-3.5" />
+                </>
+              ) : (
+                <>
+                  Expand <FiChevronDown className="w-3.5 h-3.5" />
+                </>
+              )}
+            </span>
+          </button>
 
-            <div className="space-y-2.5">
+          {certsOpen && (
+            <div className="mt-4 grid sm:grid-cols-2 gap-x-8 gap-y-2.5">
               {certifications.map((cert, idx) => (
                 <a
                   key={idx}
                   href={cert.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group p-3.5 rounded-xl bg-[#FAFBFD] dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 hover:border-navy-500 dark:hover:border-sky-500 transition-colors flex items-start justify-between gap-3"
+                  className="group flex items-baseline justify-between gap-2 py-1.5 border-b border-rule/60 dark:border-rule-dark/60 text-xs"
                 >
-                  <div className="flex items-start gap-2.5 min-w-0">
-                    <FiCheckCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                    <div className="min-w-0">
-                      <h3 className="text-xs sm:text-[13px] font-semibold text-slate-900 dark:text-white group-hover:text-navy-500 dark:group-hover:text-sky-400 leading-snug">
-                        {cert.title}
-                      </h3>
-                      <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
-                        {cert.issuer} · {cert.date}
-                      </p>
-                    </div>
-                  </div>
-                  <FiExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-navy-500 dark:group-hover:text-sky-400 shrink-0 mt-0.5" />
+                  <span className="text-ink dark:text-ink-dark group-hover:text-copper dark:group-hover:text-copper-light transition-colors">
+                    {cert.title}
+                    <span className="text-ink-subtle dark:text-ink-darkSubtle">
+                      {" "}
+                      · {cert.issuer}
+                    </span>
+                  </span>
+                  <FiArrowUpRight className="w-3 h-3 text-ink-subtle group-hover:text-copper shrink-0" />
                 </a>
               ))}
             </div>
-
-            <div className="mt-5 p-4 rounded-xl bg-navy-50/70 dark:bg-slate-900 border border-navy-100 dark:border-slate-800 flex items-center gap-3">
-              <FiAward className="w-5 h-5 text-navy-500 dark:text-sky-400 shrink-0" />
-              <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-                <strong className="text-navy-800 dark:text-white">Languages:</strong>{" "}
-                Turkish (Native) · Persian (Native) · English (Advanced) · Arabic (Beginner)
-              </p>
-            </div>
-          </div>
+          )}
         </div>
-      </div>
+      )}
+
+      {/* Languages Colophon */}
+      <p className="mt-7 pt-5 border-t border-rule dark:border-rule-dark font-mono text-xs text-ink-subtle dark:text-ink-darkSubtle">
+        <span className="uppercase tracking-wider text-ink dark:text-ink-dark mr-2.5">
+          Languages:
+        </span>
+        Turkish (Native) · Persian (Native) · English (Advanced) · Arabic (Beginner)
+      </p>
     </section>
   );
 }

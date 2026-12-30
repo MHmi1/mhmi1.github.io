@@ -10,18 +10,30 @@
   }
 
   body {
-    @apply bg-[#FAFBFD] text-slate-800 dark:bg-[#0B1120] dark:text-slate-200 transition-colors duration-200;
+    @apply bg-paper text-ink dark:bg-obsidian dark:text-ink-dark transition-colors duration-200;
   }
 
   ::selection {
-    @apply bg-sky-200/80 text-navy-900 dark:bg-sky-700/60 dark:text-white;
+    @apply bg-copper/20 text-ink dark:bg-copper-light/30 dark:text-white;
   }
 }
 
-.section-heading {
-  @apply font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-navy-800 dark:text-white;
+.tabular-nums-mono {
+  font-variant-numeric: tabular-nums;
 }
 
-.section-kicker {
-  @apply text-xs font-semibold uppercase tracking-[0.16em] text-navy-500 dark:text-sky-400 mb-1.5;
+.editorial-link {
+  @apply text-ink dark:text-ink-dark underline decoration-rule-strong dark:decoration-rule-darkStrong underline-offset-[4px] hover:decoration-copper dark:hover:decoration-copper-light hover:text-copper dark:hover:text-copper-light transition-colors;
+}
+
+.section-header {
+  @apply flex items-baseline gap-3.5 pb-4 mb-8 border-b border-rule dark:border-rule-dark;
+}
+
+.section-index {
+  @apply font-mono text-xs tracking-wider text-copper dark:text-copper-light tabular-nums-mono;
+}
+
+.section-title {
+  @apply font-serif text-2xl sm:text-[28px] font-medium tracking-tight text-ink dark:text-ink-dark;
 }

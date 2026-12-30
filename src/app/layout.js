@@ -1,20 +1,17 @@
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import { getData } from "../../lib/getData";
 
 export const metadata = {
   metadataBase: new URL("https://mhmi1.github.io"),
   title: "Mohsen Hami — AI / ML Researcher & Engineer",
   description:
-    "Mohsen Hami — M.Sc. student in Artificial Intelligence at Amirkabir University of Technology and AI/ML Engineer specializing in NLP, Contextual ASR, Multimodal LLMs, Agentic RAG, and Computer Vision.",
+    "Mohsen Hami — M.Sc. researcher in Artificial Intelligence at Amirkabir University of Technology and AI/ML Engineer specializing in Contextual ASR, NLP, Agentic RAG, Multimodal VLMs, and Edge Computer Vision.",
   icons: {
     icon: "/favicon.svg",
   },
   openGraph: {
     title: "Mohsen Hami — AI / ML Researcher & Engineer",
     description:
-      "NLP, Speech Recognition, Agentic RAG, Multimodal LLMs & Computer Vision. Published book co-author, 5 papers & manuscripts, 3+ years production ML experience.",
+      "Contextual ASR, Speech AI, Agentic RAG, Multimodal VLMs & Edge Computer Vision. Co-author of The Shape of Intelligence.",
     url: "https://mhmi1.github.io/",
     siteName: "Mohsen Hami",
     type: "website",
@@ -23,8 +20,6 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  const socialData = getData("socialMedia.json");
-
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
       <head>
@@ -35,7 +30,7 @@ export default function RootLayout({ children }) {
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap"
           rel="stylesheet"
         />
         <script
@@ -44,11 +39,7 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className="font-sans antialiased min-h-screen flex flex-col">
-        <Header cvLink={socialData?.cv || "/CV/Mohsen_Hami_CV_Dec2026_v3.pdf"} />
-        <main className="flex-1">{children}</main>
-        <Footer data={socialData} />
-      </body>
+      <body className="font-sans antialiased min-h-screen">{children}</body>
     </html>
   );
 }

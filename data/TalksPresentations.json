@@ -1,31 +1,59 @@
 {
   "TalksPresentations": [
     {
+      "title": "The Jacobian Matrix in Speech & Audio Processing",
+      "subtitle": "Adversarial Voice Commands, Model Explainability, and Sensitivity Defense",
+      "year": "Fall 2026",
+      "context": "Calculus for Data Science",
+      "institution": "Istanbul Aydın University",
+      "image": "/images/TalksPresentations/jacobian-speech-talk.jpg",
+      "url": "/talks/Jacobian_Matrix_Speech_Audio_Processing_Fall2026.pdf",
+      "download": "/talks/Jacobian_Matrix_Speech_Audio_Processing_Fall2026.pdf",
+      "linkLabel": "View Slides"
+    },
+    {
+      "title": "Text-Independent Speaker Verification: Classification and Robustness",
+      "subtitle": "A Comparative Analysis of Five Journal Studies",
+      "year": "Fall 2026",
+      "context": "Advanced Data Mining",
+      "institution": "Istanbul Aydın University",
+      "image": "/images/TalksPresentations/speaker-verification-talk.jpg",
+      "url": "/talks/Text_Independent_Speaker_Verification_Fall2026.pdf",
+      "download": "/talks/Text_Independent_Speaker_Verification_Fall2026.pdf",
+      "linkLabel": "View Slides"
+    },
+    {
       "title": "LLM-Based Automatic Speech Recognition (ASR) Models",
+      "subtitle": "",
       "year": "Winter 2025",
-      "context": "Natural Language Understanding Course",
+      "context": "Natural Language Understanding",
       "institution": "Amirkabir University of Technology",
       "image": "/images/TalksPresentations/LLM-based-ASR.png",
       "url": "https://docs.google.com/presentation/d/12dE-NPQrbSP3HWX4ZCn9faZEb33KvNBA/edit?usp=sharing&ouid=115245349454451272867&rtpof=true&sd=true",
-      "linkLabel": "View Slides"
+      "download": "",
+      "linkLabel": "Google Slides"
+    },
+    {
+      "title": "CNN Autoencoder-Based Image Denoising on Image Classification",
+      "subtitle": "",
+      "year": "Spring 2024",
+      "context": "Conference Paper Presentation",
+      "institution": "13th Intl. Conf. on Innovative Technologies",
+      "image": "/images/papers/image-denoising-paper-result.gif",
+      "url": "https://arxiv.org/abs/2405.13256",
+      "download": "",
+      "linkLabel": "arXiv Paper"
     },
     {
       "title": "Bias–Variance Tradeoff in Data Mining",
+      "subtitle": "",
       "year": "Winter 2024",
-      "context": "Data Mining Course",
+      "context": "Data Mining Seminar",
       "institution": "Bu-Ali Sina University",
       "image": "/images/TalksPresentations/Bias-var-tradeoff.png",
       "url": "https://docs.google.com/presentation/d/18-Onr9y3_8T9Js_vAEq67D9Gzupj-gHR/edit?usp=sharing&ouid=115245349454451272867&rtpof=true&sd=true",
-      "linkLabel": "View Slides"
-    },
-    {
-      "title": "Assessing the Impact of CNN Autoencoder-Based Image Denoising on Image Classification",
-      "year": "Spring 2024",
-      "context": "Conference Paper Presentation",
-      "institution": "13th Intl. Conf. on Innovative Technologies in Science, Engineering & Technology",
-      "image": "/images/papers/image-denoising-paper-result.gif",
-      "url": "https://arxiv.org/abs/2405.13256",
-      "linkLabel": "Read Paper (arXiv)"
+      "download": "",
+      "linkLabel": "Google Slides"
     }
   ]
 }

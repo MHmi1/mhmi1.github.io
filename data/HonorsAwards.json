@@ -4,92 +4,92 @@
       "date": "2026",
       "title": "2-Year Master's Merit Scholarship (Vazvaei Plan)",
       "org": "Iranian National Elites Foundation (INEF)",
-      "detail": "Awarded two years of graduate merit scholarship and financial support recognizing academic and research excellence."
+      "detail": "Merit scholarship recognizing graduate academic and research distinction."
     },
     {
-      "date": "May 2025",
-      "title": "Rahi Show National Challenge — 5 Billion IRR (~US$6,000) Industrial Research Grant",
-      "org": "Daneshmand Research and Development Institute",
-      "detail": "Selected with the Signal-e Omid research team to design a general-purpose computer vision defect detection and control system for glass container production lines."
+      "date": "2025",
+      "title": "Rahi Show National Challenge — 5 Billion IRR (~US$6,000) Grant",
+      "org": "Daneshmand R&D Institute",
+      "detail": "Awarded with the Signal-e Omid team for edge-deployed industrial glass bottle defect inspection."
     },
     {
       "date": "2024",
       "title": "International Excellence Award Scholarship (£10,000)",
       "org": "University of Glasgow",
-      "detail": "Awarded a £10,000 merit scholarship for the M.Sc. in Computing Science / Data Science."
+      "detail": "Merit scholarship offered for the M.Sc. in Computing Science / Data Science."
     },
     {
-      "date": "Apr 2024",
+      "date": "2024",
       "title": "First Student to Graduate in 7 Semesters",
-      "org": "Bu-Ali Sina University — Computer Engineering",
-      "detail": "First student in the department to complete all 140 undergraduate credits in 7 semesters instead of 8 (17.74/20 overall GPA)."
+      "org": "Bu-Ali Sina University · Computer Engineering",
+      "detail": "First in the department to complete all 140 B.Sc. credits in 7 semesters (GPA 17.74/20)."
     },
     {
-      "date": "Dec 2023",
+      "date": "2023",
       "title": "Ranked 3rd of 44 Students (Top 8%)",
-      "org": "Bu-Ali Sina University — 2020 Cohort",
-      "detail": "Achieved 3.95/4.0 across the last 60 credits, qualifying for Gifted-Talent direct M.Sc. admission without an entrance exam."
+      "org": "Bu-Ali Sina University · 2020 Cohort",
+      "detail": "3.95/4.0 across the last 60 credits; qualified for Gifted-Talent direct M.Sc. admission."
     },
     {
-      "date": "Spring 2023",
+      "date": "2023",
       "title": "3rd Place — DDDM AI Contest",
       "org": "Student Affairs Organization & Bu-Ali Sina University",
-      "detail": "Placed 3rd in the national applied data mining and AI modeling competition."
+      "detail": "Placed 3rd in the national applied data mining and AI modeling challenge."
     },
     {
-      "date": "Contest",
+      "date": "National",
       "title": "Iranian Annual AI Prize (IAAA) — Speaker Verification Track",
       "org": "National AI Competition",
-      "detail": "Completed the national speaker verification challenge in speech biometrics and audio processing."
+      "detail": "Completed the national speaker verification biometrics benchmark."
     }
   ],
   "certifications": [
     {
       "title": "Neural Networks and Deep Learning",
-      "issuer": "DeepLearning.AI · Coursera",
-      "date": "Aug 2023",
+      "issuer": "DeepLearning.AI",
+      "date": "2023",
       "url": "https://coursera.org/verify/G8VK6PUMYJJZ"
     },
     {
       "title": "Introduction to TensorFlow for AI, ML, and Deep Learning",
-      "issuer": "DeepLearning.AI · Coursera",
-      "date": "Aug 2023",
+      "issuer": "DeepLearning.AI",
+      "date": "2023",
       "url": "https://coursera.org/verify/SEHSFRC39TXT"
     },
     {
       "title": "Machine Learning: Classification",
-      "issuer": "University of Washington · Coursera",
-      "date": "Aug 2023",
+      "issuer": "University of Washington",
+      "date": "2023",
       "url": "https://coursera.org/verify/8WNUETYPHMPX"
     },
     {
       "title": "Machine Learning: Clustering & Retrieval",
-      "issuer": "University of Washington · Coursera",
-      "date": "Aug 2023",
+      "issuer": "University of Washington",
+      "date": "2023",
       "url": "https://coursera.org/verify/XK3RJZLBDWHX"
     },
     {
       "title": "Machine Learning with Python",
-      "issuer": "IBM · Coursera",
-      "date": "Aug 2023",
+      "issuer": "IBM",
+      "date": "2023",
       "url": "https://coursera.org/verify/AW282Z8KFTNF"
     },
     {
       "title": "Data Visualization with Python",
-      "issuer": "IBM · Coursera",
-      "date": "Aug 2023",
+      "issuer": "IBM",
+      "date": "2023",
       "url": "https://coursera.org/verify/4H8X8HJZDVXC"
     },
     {
       "title": "Databases and SQL for Data Science with Python",
-      "issuer": "IBM · Coursera",
-      "date": "Jul 2023",
+      "issuer": "IBM",
+      "date": "2023",
       "url": "https://coursera.org/verify/2Q443EU4TMBF"
     },
     {
       "title": "Data Analysis with Python",
-      "issuer": "IBM · Coursera",
-      "date": "Jul 2023",
+      "issuer": "IBM",
+      "date": "2023",
       "url": "https://coursera.org/verify/4XS8Q95RNAJT"
     }
   ]

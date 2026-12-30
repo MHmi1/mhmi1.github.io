@@ -2,57 +2,39 @@
   "news": [
     {
       "date": "Dec 2026",
-      "category": "Research",
-      "text": "Submitted our first-author paper on Graph-Spectral Surrogate-Assisted Optimization for Protection-Aware Energy Storage Planning (under review), and finalizing two first-author speech AI manuscripts at SLT Lab."
+      "text": "Submitted our first-author manuscript on graph-spectral surrogate optimization for distribution grids (under review) and finalized two first-author speech AI manuscripts at SLT Lab."
     },
     {
       "date": "Oct 2026",
-      "category": "Mobility",
-      "text": "Joined Istanbul Aydın University in Istanbul, Türkiye as a bilateral exchange M.Sc. student for the Fall 2026–2027 semester."
+      "text": "Joined Istanbul Aydın University in Istanbul, Türkiye for a bilateral M.Sc. exchange semester and delivered graduate seminars on Jacobian speech explainability and speaker verification."
+    },
+    {
+      "date": "Summer 2026",
+      "text": "Led a corporate workshop on Prompt & Context Engineering at Mehr Iran Bank."
     },
     {
       "date": "2026",
-      "category": "Book",
-      "text": "Co-authored and published 'The Shape of Intelligence: From Data and Classical Models to Transformers, Generative Systems, and Trustworthy Deployment' (ISBN: 9798146794730).",
-      "linkLabel": "Zenodo DOI",
-      "linkUrl": "https://doi.org/10.5281/zenodo.24718068"
+      "text": "Published 'The Shape of Intelligence: From Data and Classical Models to Transformers, Generative Systems, and Trustworthy Deployment' via Amazon KDP (ISBN 9798146794730).",
+      "linkLabel": "Amazon",
+      "linkUrl": "https://www.amazon.com/Shape-Intelligence-Transformers-trustworthy-Interactive/dp/B0HTD9GB7G"
     },
     {
       "date": "2026",
-      "category": "Award",
-      "text": "Awarded the 2-Year Master's Merit Scholarship (Vazvaei Plan) by the Iranian National Elites Foundation (INEF) for academic and research excellence."
+      "text": "Awarded the 2-Year Master's Merit Scholarship (Vazvaei Plan) by the Iranian National Elites Foundation (INEF)."
     },
     {
       "date": "Nov 2025",
-      "category": "Industry",
-      "text": "Joined Adan AI as an AI Engineer, building production agentic RAG, VLM document preprocessing, and LLM-as-a-Judge evaluation pipelines for banking and university deployments."
+      "text": "Joined Adan AI as an AI Engineer building production agentic RAG, VLM OCR pipelines, and LLM-as-a-Judge evaluation suites."
     },
     {
       "date": "Sep 2025",
-      "category": "Research",
-      "text": "Joined the Speech and Language Technology Laboratory (SLT Lab) at Amirkabir University of Technology as a Graduate Research Assistant.",
+      "text": "Joined the Speech & Language Technology Laboratory (SLT Lab) at Amirkabir University of Technology as a Graduate Research Assistant.",
       "linkLabel": "SLT Lab",
       "linkUrl": "https://slt-aut.ir/members"
     },
     {
       "date": "May 2025",
-      "category": "Grant",
-      "text": "Awarded a 5 Billion IRR (~US$6,000) industrial research grant in the Rahi Show National Challenge (Daneshmand R&D Institute) for a general-purpose glass container defect detection and control system."
-    },
-    {
-      "date": "Sep 2024",
-      "category": "Education",
-      "text": "Admitted to the M.Sc. in Artificial Intelligence at Amirkabir University of Technology through the Gifted-Talent direct admission program (no entrance exam)."
-    },
-    {
-      "date": "2024",
-      "category": "Award",
-      "text": "Awarded the £10,000 International Excellence Award Scholarship for the M.Sc. program at the University of Glasgow."
-    },
-    {
-      "date": "Apr 2024",
-      "category": "Education",
-      "text": "Graduated B.Sc. in Computer Engineering from Bu-Ali Sina University — first student in the department to complete all 140 credits in 7 semesters (ranked 3rd of 44, 3.95/4.0 last 60 credits)."
+      "text": "Awarded a 5 Billion IRR (~US$6,000) industrial research grant in the Rahi Show National Challenge for edge-deployed glass bottle defect inspection."
     }
   ]
 }

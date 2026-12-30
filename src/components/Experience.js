@@ -59,7 +59,13 @@ export default function Experience({ industry = [], teaching = [] }) {
                 key={idx}
                 className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-soft transition-shadow flex flex-col sm:flex-row gap-4"
               >
-                <div className="shrink-0 w-12 h-12 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 flex items-center justify-center overflow-hidden">
+                <div
+                  className={`shrink-0 w-12 h-12 rounded-xl border flex items-center justify-center overflow-hidden ${
+                    exp.logo
+                      ? "bg-white dark:bg-white/95 border-slate-200/80 dark:border-slate-700 p-1"
+                      : "bg-slate-50 dark:bg-slate-800 border-slate-200/80 dark:border-slate-700"
+                  }`}
+                >
                   {exp.logo ? (
                     <img
                       src={exp.logo}
@@ -131,7 +137,7 @@ export default function Experience({ industry = [], teaching = [] }) {
                   key={idx}
                   className="p-4 rounded-xl bg-white dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800 flex items-center gap-3.5"
                 >
-                  <div className="shrink-0 w-10 h-10 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 flex items-center justify-center overflow-hidden">
+                  <div className="shrink-0 w-10 h-10 rounded-lg bg-white dark:bg-white/95 border border-slate-200/80 dark:border-slate-700 p-0.5 flex items-center justify-center overflow-hidden">
                     <img
                       src={t.logo}
                       alt={t.organization}

@@ -255,7 +255,13 @@ export default function HeroAbout({ educations = [], social = {} }) {
                 key={idx}
                 className="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-soft transition-shadow flex gap-3.5 items-start"
               >
-                <div className="shrink-0 w-11 h-11 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 flex items-center justify-center overflow-hidden">
+                <div
+                  className={`shrink-0 w-11 h-11 rounded-lg border flex items-center justify-center overflow-hidden ${
+                    edu.image
+                      ? "bg-white dark:bg-white/95 border-slate-200/80 dark:border-slate-700 p-0.5"
+                      : "bg-slate-50 dark:bg-slate-800 border-slate-200/80 dark:border-slate-700"
+                  }`}
+                >
                   {edu.image ? (
                     <img
                       src={edu.image}

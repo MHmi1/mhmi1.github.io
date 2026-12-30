@@ -62,8 +62,8 @@ export default function Publications({ items = [] }) {
       className="py-16 sm:py-20 border-b border-slate-200/80 dark:border-slate-800/80 scroll-mt-16"
     >
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-          <div>
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+          <div className="max-w-2xl">
             <p className="section-kicker">Research Output</p>
             <h2 className="section-heading">Publications, Manuscripts &amp; Book</h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
@@ -80,7 +80,7 @@ export default function Publications({ items = [] }) {
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-1.5 bg-slate-100/90 dark:bg-slate-900 p-1 rounded-xl border border-slate-200/80 dark:border-slate-800 self-start">
+          <div className="flex flex-wrap sm:flex-nowrap shrink-0 gap-1.5 bg-slate-100/90 dark:bg-slate-900 p-1 rounded-xl border border-slate-200/80 dark:border-slate-800 self-start">
             {FILTERS.map((f) => {
               const active = filter === f.key;
               return (
@@ -88,7 +88,7 @@ export default function Publications({ items = [] }) {
                   key={f.key}
                   type="button"
                   onClick={() => setFilter(f.key)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+                  className={`whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
                     active
                       ? "bg-white dark:bg-slate-800 text-navy-800 dark:text-white shadow-sm"
                       : "text-slate-600 dark:text-slate-400 hover:text-navy-800 dark:hover:text-white"
@@ -258,6 +258,9 @@ export default function Publications({ items = [] }) {
       {/* BibTeX Modal */}
       {bibtexItem && (
         <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="BibTeX citation"
           className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4"
           onClick={() => setBibtexItem(null)}
         >
@@ -284,7 +287,7 @@ export default function Publications({ items = [] }) {
               </button>
             </div>
             <div className="p-5">
-              <pre className="p-4 rounded-xl bg-slate-950 text-sky-100 font-mono text-xs leading-relaxed overflow-x-auto">
+              <pre className="p-4 rounded-xl bg-slate-950 text-sky-100 font-mono text-xs leading-relaxed whitespace-pre-wrap break-words overflow-x-auto">
                 {bibtexItem.bibtex}
               </pre>
               <div className="mt-4 flex justify-end gap-2">

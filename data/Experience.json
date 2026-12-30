@@ -1,69 +1,129 @@
 {
-    "experience": [
-        {
-            "position": "Research Assistant",
-            "laboratory": "Robot Intelligence & Vision Laboratory (RIV Lab)",
-            "url": "https://rivlab.github.io/",
-            "logo": "/images/experience/robot.svg",
-            "type": "Part-time",
-            "date": "Sep 2023 - March 2024",
-            "information": [
-                "Worked on deep learning and computer vision projects related to Bachelor's thesis.",
-                "Developed models for multiple sclerosis lesion segmentation in brain MRI images.",
-                "Under the supervision of Prof. Hassan Khotanlou."
-            ]
-        },
-        {
-            "position": "Machine Learning Engineer",
-            "company": "Nama Pardaz Payam",
-            "url": "https://namapardaz.com/about-us",
-            "logo": "/images/experience/NPPCO.webp",
-            "type": "Remote, Contract",
-            "date": "April 2023 - Sep 2024",
-            "information": [
-                "Designed end-to-end medical image processing pipelines for classification and segmentation.",
-                "Worked with imbalanced and noisy datasets for robust model development.",
-                "Developed OCR, object detection, and tracking systems."
-            ]
-        },
-        {
-            "position": "Machine Learning Engineer",
-            "company": "Shatel Company",
-            "url": "https://www.shatel.ir/",
-            "logo": "/images/experience/shatel.png",
-            "type": "Full-time",
-            "date": "Sep 2024 - Present",
-            "information": [
-                "Designing and deploying end-to-end multi-modal models, including Speech-to-Text pipelines.",
-                "Developing AI-powered solutions for telecom data processing.",
-                "Optimizing machine learning models for large-scale applications."
-            ]
-        },
-        {
-            "position": "Teaching Assistant",
-            "institution": "AmirKabir University of Technology",
-            "url": "https://aut.ac.ir/en",
-            "logo": "/images/experience/aut.png",
-            "type": "Part-time",
-            "date": "Sep 2024 - Jan 2025",
-            "information": [
-                "Instructor for 'Computer Fundamentals and Programming Workshop (C Language)'.",
-                "Designed coursework and guided students in hands-on programming exercises.",
-                "Assisted in grading and evaluating assignments."
-            ]
-        },
-        {
-            "position": "Teaching Assistant",
-            "institution": "Bu-Ali Sina University",
-            "url": "https://basu.ac.ir/en",
-            "logo": "/images/experience/basu-logo.jpg",
-            "type": "Part-time",
-            "date": "Sep 2021 - March 2024",
-            "information": [
-                "Assisted in multiple courses including 'Artificial Intelligence & Expert Systems', 'Operating Systems', and 'Data Structures'.",
-                "Conducted tutorials, reviewed assignments, and provided guidance to students.",
-                "Collaborated with professors to improve course content and learning resources."
-            ]
-        }
-    ]
+  "industry": [
+    {
+      "position": "AI Engineer",
+      "organization": "Adan AI",
+      "location": "Tehran, Iran",
+      "url": "https://ir.linkedin.com/company/adan-ai",
+      "logo": "",
+      "monogram": "AD",
+      "type": "Full-time · On-site",
+      "date": "Nov 2025 – Oct 2026",
+      "category": "industry",
+      "information": [
+        "Designed and delivered production agentic chatbots and agentic RAG systems deployed for a major bank and the University of Tehran.",
+        "Built end-to-end document preprocessing pipelines incorporating Vision-Language Models (VLMs) for layout-heavy OCR and local-model retrieval quality.",
+        "Implemented Branch-Solve-Merge (BSM) structured agent workflows, chatbot guardrails, and automated LLM-as-a-Judge evaluation pipelines."
+      ]
+    },
+    {
+      "position": "Graduate Research Assistant",
+      "organization": "SLT Lab — Amirkabir University of Technology",
+      "location": "Tehran, Iran",
+      "url": "https://slt-aut.ir/members",
+      "logo": "/images/experience/aut.png",
+      "monogram": "SLT",
+      "type": "Research · Graduate",
+      "date": "Sep 2025 – Present",
+      "category": "research",
+      "information": [
+        "Member of the Speech and Language Technology Laboratory conducting M.Sc. thesis research in contextual speech recognition and NLP.",
+        "Leading two first-author manuscripts on contextual RNN-Transducer ASR with conformal entity pruning and training-free few-shot open-set keyword spotting."
+      ]
+    },
+    {
+      "position": "Machine Learning Engineer",
+      "organization": "PART AI Research Center",
+      "location": "Tehran, Iran",
+      "url": "https://www.linkedin.com/company/partdp-ai/posts/",
+      "logo": "",
+      "monogram": "PA",
+      "type": "Project-based · On-site",
+      "date": "Apr 2025 – Nov 2025",
+      "category": "industry",
+      "information": [
+        "Engineered and deployed LLM-based Persian homograph disambiguation modules integrated into a production Text-to-Speech (TTS) pipeline.",
+        "Optimized inference quality and latency for natural-sounding speech synthesis across real-world text domains."
+      ]
+    },
+    {
+      "position": "Machine Learning Engineer",
+      "organization": "Shatel",
+      "location": "Tehran, Iran",
+      "url": "https://linkedin.com/company/shatel",
+      "logo": "/images/experience/shatel.png",
+      "monogram": "SH",
+      "type": "Full-time · On-site",
+      "date": "Sep 2024 – May 2025",
+      "category": "industry",
+      "information": [
+        "Designed and deployed multimodal AI models, including an end-to-end Speech-to-Text (ASR) pipeline for production telecommunications use.",
+        "Built reproducible preprocessing, training, and serving workflows with PyTorch, Hugging Face Transformers, and FastAPI."
+      ]
+    },
+    {
+      "position": "Machine Learning Engineer",
+      "organization": "Nama Pardaz Payam",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/company/namapardaz/posts/",
+      "logo": "/images/experience/NPPCO.webp",
+      "monogram": "NP",
+      "type": "Remote · Contract",
+      "date": "Apr 2023 – Sep 2024",
+      "category": "industry",
+      "information": [
+        "Developed end-to-end medical image classification and segmentation pipelines tailored to noisy, domain-specific clinical datasets.",
+        "Built production OCR models and real-time object detection and tracking modules."
+      ]
+    },
+    {
+      "position": "Undergraduate Research Assistant",
+      "organization": "RIV Lab — Bu-Ali Sina University",
+      "location": "Hamadan, Iran",
+      "url": "https://linkedin.com/company/rivlab",
+      "logo": "/images/experience/robot.svg",
+      "monogram": "RIV",
+      "type": "Research · On-site",
+      "date": "Jun–Jul 2023 & Sep 2023–Mar 2024",
+      "category": "research",
+      "information": [
+        "Conducted applied deep learning and computer vision research under Prof. Hassan Khotanlou.",
+        "Designed a U-Net++ segmentation pipeline for multiple sclerosis lesion delineation in brain MRI scans (B.Sc. thesis grade: 19.9/20)."
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "position": "Teaching Assistant — Applied Machine Learning",
+      "organization": "Amirkabir University of Technology",
+      "instructor": "Dr. Nazer Fard",
+      "location": "Tehran, Iran",
+      "date": "Mar – Aug 2025",
+      "logo": "/images/experience/aut.png"
+    },
+    {
+      "position": "Workshop Instructor — Computer Fundamentals & Programming (C)",
+      "organization": "Amirkabir University of Technology",
+      "instructor": "Computer Engineering Dept.",
+      "location": "Tehran, Iran",
+      "date": "Sep 2024 – Jan 2025",
+      "logo": "/images/experience/aut.png"
+    },
+    {
+      "position": "Teaching Assistant — Artificial Intelligence & Expert Systems",
+      "organization": "Bu-Ali Sina University",
+      "instructor": "Dr. Mir Hossein Dezfoulian",
+      "location": "Hamadan, Iran",
+      "date": "Sep 2023 – Mar 2024",
+      "logo": "/images/experience/basu-logo.jpg"
+    },
+    {
+      "position": "Teaching Assistant — Data Structures",
+      "organization": "Bu-Ali Sina University",
+      "instructor": "Eng. Elham Afshar",
+      "location": "Hamadan, Iran",
+      "date": "Mar – Aug 2023",
+      "logo": "/images/experience/basu-logo.jpg"
+    }
+  ]
 }

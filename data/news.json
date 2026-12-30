@@ -1,41 +1,58 @@
 {
-    "news": [
-        {
-            "date": "February 2025",
-            "text": [
-                "Our project won ",
-                {
-                    "word": "2nd Place ",
-                    "url": "https://www.elitefoundation.ir/"
-                },
-                "in the 'Designing and Building a Rescue Robot with the Ability to Identify the Injured' challenge organized by the Iranian National Elite Foundation! 🏆"
-            ]
-        },
-        {
-            "date": "December 2024",
-            "text": [
-                "Awarded the ",
-                {
-                    "word": "International Excellence Award (£10,000) ",
-                    "url": "https://www.gla.ac.uk/scholarships/internationalexcellenceaward/"
-                },
-                "for my Master's in Computing Science at the University of Glasgow! 🎓"
-            ]
-        },
-        {
-            "date": "September 2024",
-            "text": [
-                "Admitted to the ",
-                {
-                    "word": "M.Sc. in Artificial Intelligence",
-                    "url": "https://aut.ac.ir/en"
-                },
-                "at AmirKabir University of Technology through the gifted talent (without exam) program! 🎉"
-            ]
-        },
-        {
-            "date": "March 2024",
-            "text": ["Graduated from Bu-Ali Sina University with a Bachelor's in Computer Engineering! 🎓"]
-        }
-    ]
+  "news": [
+    {
+      "date": "Dec 2026",
+      "category": "Research",
+      "text": "Submitted our first-author paper on Graph-Spectral Surrogate-Assisted Optimization for Protection-Aware Energy Storage Planning (under review), and finalizing two first-author speech AI manuscripts at SLT Lab."
+    },
+    {
+      "date": "Oct 2026",
+      "category": "Mobility",
+      "text": "Joined Istanbul Aydın University in Istanbul, Türkiye as a bilateral exchange M.Sc. student for the Fall 2026–2027 semester."
+    },
+    {
+      "date": "2026",
+      "category": "Book",
+      "text": "Co-authored and published 'The Shape of Intelligence: From Data and Classical Models to Transformers, Generative Systems, and Trustworthy Deployment' (ISBN: 9798146794730).",
+      "linkLabel": "Zenodo DOI",
+      "linkUrl": "https://doi.org/10.5281/zenodo.24718068"
+    },
+    {
+      "date": "2026",
+      "category": "Award",
+      "text": "Awarded the 2-Year Master's Merit Scholarship (Vazvaei Plan) by the Iranian National Elites Foundation (INEF) for academic and research excellence."
+    },
+    {
+      "date": "Nov 2025",
+      "category": "Industry",
+      "text": "Joined Adan AI as an AI Engineer, building production agentic RAG, VLM document preprocessing, and LLM-as-a-Judge evaluation pipelines for banking and university deployments."
+    },
+    {
+      "date": "Sep 2025",
+      "category": "Research",
+      "text": "Joined the Speech and Language Technology Laboratory (SLT Lab) at Amirkabir University of Technology as a Graduate Research Assistant.",
+      "linkLabel": "SLT Lab",
+      "linkUrl": "https://slt-aut.ir/members"
+    },
+    {
+      "date": "May 2025",
+      "category": "Grant",
+      "text": "Awarded a 5 Billion IRR (~US$6,000) industrial research grant in the Rahi Show National Challenge (Daneshmand R&D Institute) for a general-purpose glass container defect detection and control system."
+    },
+    {
+      "date": "Sep 2024",
+      "category": "Education",
+      "text": "Admitted to the M.Sc. in Artificial Intelligence at Amirkabir University of Technology through the Gifted-Talent direct admission program (no entrance exam)."
+    },
+    {
+      "date": "2024",
+      "category": "Award",
+      "text": "Awarded the £10,000 International Excellence Award Scholarship for the M.Sc. program at the University of Glasgow."
+    },
+    {
+      "date": "Apr 2024",
+      "category": "Education",
+      "text": "Graduated B.Sc. in Computer Engineering from Bu-Ali Sina University — first student in the department to complete all 140 credits in 7 semesters (ranked 3rd of 44, 3.95/4.0 last 60 credits)."
+    }
+  ]
 }

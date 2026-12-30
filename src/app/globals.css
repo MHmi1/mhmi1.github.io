@@ -2,28 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+  body {
+    @apply bg-[#FAFBFD] text-slate-800 dark:bg-[#0B1120] dark:text-slate-200 transition-colors duration-200;
+  }
+
+  ::selection {
+    @apply bg-sky-200/80 text-navy-900 dark:bg-sky-700/60 dark:text-white;
   }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: #ffff;
+.section-heading {
+  @apply font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-navy-800 dark:text-white;
 }
 
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+.section-kicker {
+  @apply text-xs font-semibold uppercase tracking-[0.16em] text-navy-500 dark:text-sky-400 mb-1.5;
 }

@@ -1,30 +1,64 @@
 {
-    "educations": [
-        {
-            "image": "/images/experience/aut.png",
-            "university": "AmirKabir University of Technology",
-            "degree": "M.Sc., Artificial Intelligence",
-            "date": "September 2024 - Present",
-            "details": []
-        },
-        {
-            "image": "/images/experience/buali.png",
-            "university": "Bu-Ali Sina University",
-            "degree": "B.Sc., Computer Engineering",
-            "date": "September 2020 - March 2024",
-            "details": [
-                "GPA: 17.74/20 - 3rd Rank - Last two years GPA (60 credits): 3.95/4"
-            ]
-        },
-        {
-            "image": "/images/experience/logo-sampad-new.jpeg",
-            "university": "National Organization for Development of Exceptional Talents (NODET)",
-            "degree": "Diploma, Mathematics and Physics",
-            "date": "September 2016 - June 2020",
-            "details": [
-                "",
-                "Graduated with honors"
-            ]
-        }
-    ]
+  "educations": [
+    {
+      "image": "",
+      "monogram": "IAU",
+      "university": "Istanbul Aydın University",
+      "location": "Istanbul, Türkiye",
+      "degree": "M.Sc. Bilateral Exchange Semester — Computer Engineering (English, Thesis)",
+      "date": "Oct 2026 – Jan 2027",
+      "badge": "Bilateral Exchange",
+      "badgeTone": "blue",
+      "url": "https://www.aydin.edu.tr/en-us/Pages/default.aspx",
+      "details": [
+        "One-semester inter-university bilateral exchange under the Graduate School of Education.",
+        "Graduate coursework: Advanced Data Mining and Calculus for Data Science."
+      ]
+    },
+    {
+      "image": "/images/experience/aut.png",
+      "monogram": "AUT",
+      "university": "Amirkabir University of Technology (Tehran Polytechnic)",
+      "location": "Tehran, Iran",
+      "degree": "M.Sc. in Artificial Intelligence & Robotics",
+      "date": "Sep 2024 – Expected Aug 2027",
+      "badge": "Gifted-Talent Admission",
+      "badgeTone": "amber",
+      "url": "https://aut.ac.ir/en",
+      "details": [
+        "Admitted directly without an entrance exam via the Gifted-Talent Program · YÖK-recognized university.",
+        "Thesis: Contextual Speech Recognition (SLT Lab, supervised by Dr. Hossein Zeinali).",
+        "Core coursework: NLP, NLU, Speech Processing, Deep Learning, Big Data Analysis, and Meta-Heuristic Optimization."
+      ]
+    },
+    {
+      "image": "/images/experience/buali.png",
+      "monogram": "BASU",
+      "university": "Bu-Ali Sina University",
+      "location": "Hamadan, Iran",
+      "degree": "B.Sc. in Computer Engineering",
+      "date": "Sep 2020 – Apr 2024",
+      "badge": "3rd of 44 · 7 Semesters",
+      "badgeTone": "emerald",
+      "url": "https://basu.ac.ir/en",
+      "details": [
+        "Overall GPA: 17.74/20 · Last 60 Credits: 19.08/20 (3.95/4.0) · Ranked 3rd (Top 8%) · First student in the department to graduate in 7 semesters · YÖK-recognized.",
+        "Thesis: Multiple Sclerosis Lesion Segmentation in Brain MRI Using Deep Neural Networks (19.9/20; supervised by Prof. Hassan Khotanlou, RIV Lab)."
+      ]
+    },
+    {
+      "image": "/images/experience/logo-sampad-new.jpeg",
+      "monogram": "NODET",
+      "university": "Allameh Helli 2 High School (NODET)",
+      "location": "Ghorveh, Iran",
+      "degree": "Diploma in Mathematics & Physics",
+      "date": "Sep 2016 – Jun 2019",
+      "badge": "Exceptional Talents",
+      "badgeTone": "slate",
+      "url": "",
+      "details": [
+        "National Organization for Development of Exceptional Talents (SAMPAD) · GPA: 16.76/20."
+      ]
+    }
+  ]
 }

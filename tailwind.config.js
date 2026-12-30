@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: "class",
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -7,27 +8,34 @@ module.exports = {
   ],
   theme: {
     extend: {
-      // fontFamily: {
-      //   sans: ['Inter', 'sans-serif'], // Replace 'Inter' with your desired font
-      // },
-      backgroundImage: {
-      //  "bgImage" : "url(/public/bgImage.png)"
+      fontFamily: {
+        sans: ["var(--font-sans)", "system-ui", "-apple-system", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
       },
       colors: {
-        "gray": "#80898F",
-        "gray-dark": "#485966",
-        "primary1": "#DCE6ED"
-      },
-      screens: {
-        '3xl': '2050px',
-        // => @media (min-width: 640px) { ... }
-  
+        navy: {
+          50: "#F0F5FA",
+          100: "#DCE6F2",
+          200: "#B8CEE5",
+          300: "#8EB1D5",
+          400: "#4F83B1",
+          500: "#1D5B82",
+          600: "#184D71",
+          700: "#144061",
+          800: "#0F2A4A",
+          900: "#091B33",
+        },
+        surface: {
+          light: "#FAFBFD",
+          dark: "#0B1120",
+          cardDark: "#111827",
+        },
       },
       boxShadow: {
-        "3xl": "-8px 8px 35.73px 1.82px rgba(138, 138, 138, 0.17)",
-        "4xl": "-11.96px 11.96px 36.45px 7.98px rgba(138, 164, 191, 0.07)",
-
-      }
+        soft: "0 1px 2px rgba(15, 42, 74, 0.04), 0 8px 24px -12px rgba(15, 42, 74, 0.12)",
+        card: "0 2px 10px -2px rgba(15, 42, 74, 0.06), 0 12px 32px -16px rgba(15, 42, 74, 0.14)",
+      },
     },
   },
   plugins: [],

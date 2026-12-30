@@ -1,44 +1,54 @@
-'use client'
-import { useState } from 'react';
-import Image from 'next/image';
-import Cart from './Cart';
-import talksRectangle1 from '../../public/images/design/talksRectangle1.svg';
-import talksRectangle2 from '../../public/images/design/talksRectangle2.svg';
-import talksRectangle3 from '../../public/images/design/talksRectangle3.svg';
+import { FiExternalLink } from "react-icons/fi";
 
-const TalksPresentations = (props) => {
-  const [showAllTalksPresentations, setShowAllTalksPresentations] = useState(false);
-
+export default function TalksPresentations({ items = [] }) {
   return (
-    <div id="TalksSection" className="relative scroll-mt-16">
-      <Image src={talksRectangle1} alt="" className="absolute left-0 top-[20%] -z-10 hidden lg:block" />
-      <Image src={talksRectangle2} alt="" className="absolute right-0 top-[50%] -z-10 hidden lg:block" />
-      <Image src={talksRectangle3} alt="" className="absolute right-8 top-[70%] -z-10 hidden lg:block" />
-      <div className="container m-auto px-7 lg:px-10 xl:px-20 2xl:px-28 3xl:px-44 pt-8 md:pt-16">
-        <div className="">
-          <p className="text-gray-dark  text-xl xl:text-2xl 2xl:text-3xl mb-3">Talks & Presentations</p>
+    <section id="TalksSection" className="py-16 sm:py-20 scroll-mt-16">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8">
+        <div className="mb-8">
+          <p className="section-kicker">Seminars &amp; Lectures</p>
+          <h2 className="section-heading">Talks &amp; Presentations</h2>
         </div>
-        <div className="flex flex-col items-center justify-center pt-8 xl:pt-16">
-          {props.data.TalksPresentations.slice(0, 3).map((talksPresentations, index) =>
-            <Cart key={index} author={false} data={talksPresentations} />
-          )}
-        </div>
-        <div className={`${showAllTalksPresentations ? 'opacity-100' : 'opacity-0'} transition-opacity ease-in duration-700 flex flex-col items-center justify-center`}>
-          {showAllTalksPresentations && props.data.TalksPresentations.slice(3).map((talksPresentations, index) =>
-            <Cart key={index} author={false} data={talksPresentations} />
-          )}
-        </div>
-          {
-            props.data.TalksPresentations.length > 3 &&
-            <button className="text-[#748595] text-xs md:text-sm xl:text-base bg-primary1 mt-6 py-2 px-4 rounded-lg mx-auto flex mb-10"
-            onClick={() => setShowAllTalksPresentations(!showAllTalksPresentations)}
-          >
-            {showAllTalksPresentations ? 'show less' : `show more`}
-          </button>
-          }
-      </div>
-    </div>
-  )
-}
 
-export default TalksPresentations
+        <div className="grid md:grid-cols-3 gap-5">
+          {items.map((talk, idx) => (
+            <a
+              key={idx}
+              href={talk.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-2xl overflow-hidden bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-soft hover:border-navy-300 dark:hover:border-sky-700 transition-all flex flex-col"
+            >
+              <div className="aspect-[16/10] bg-slate-100 dark:bg-slate-800 overflow-hidden border-b border-slate-100 dark:border-slate-800">
+                <img
+                  src={talk.image}
+                  alt={talk.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                />
+              </div>
+
+              <div className="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div className="font-mono text-[11px] font-semibold text-navy-500 dark:text-sky-400">
+                    {talk.year} · {talk.context}
+                  </div>
+                  <h3 className="mt-1.5 font-semibold text-sm sm:text-[15px] text-navy-800 dark:text-white group-hover:text-navy-500 dark:group-hover:text-sky-400 leading-snug">
+                    {talk.title}
+                  </h3>
+                  <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                    {talk.institution}
+                  </p>
+                </div>
+
+                <div className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-navy-500 dark:text-sky-400">
+                  {talk.linkLabel || "Open Slides"}
+                  <FiExternalLink className="w-3.5 h-3.5" />
+                </div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

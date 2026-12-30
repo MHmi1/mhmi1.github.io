@@ -1,0 +1,80 @@
+{
+  "projects": [
+    {
+      "title": "CoveChat — Open-Source AI Bots Marketplace",
+      "category": "Agents & Systems",
+      "badge": "Active Contributor",
+      "description": "Contributing to CoveChat, a self-hosted privacy-first AI workspace, maintaining its open-source AI Bots Marketplace hosting sandboxed .covebot WebAssembly agent modules. Built the verified Professor Digital Twin (v1.0.0) with in-Wasm hybrid retrieval, DOCX/XLSX/PDF/image parsing, syllabus-only mode, sub-bot spawning, and persistent memory.",
+      "tech": ["WebAssembly", "Hybrid RAG", "Agentic Bots", "Multilingual"],
+      "github": "https://github.com/MHmi1/CoveChat_Bots_MarketPlace",
+      "live": "https://covechat.dev/"
+    },
+    {
+      "title": "Turkish Language AI Suite — PII Redaction & ABSA",
+      "category": "NLP & LLMs",
+      "badge": "Turkish NLP",
+      "description": "Fine-tuned ModernBERT-TR token classifier paired with deterministic identifier validators for Turkish banking PII redaction (FastAPI service + windowed span overlap resolution), plus a two-stage ModernBERT-TR Aspect-Based Sentiment Analysis pipeline with dataset auditing and held-out evaluation.",
+      "tech": ["ModernBERT-TR", "FastAPI", "Token Classification", "ABSA"],
+      "github": "https://github.com/MHmi1/Turkish_lang_tasks",
+      "live": ""
+    },
+    {
+      "title": "Agentic RAG Systems (IKAF & Benolix)",
+      "category": "Agents & Systems",
+      "badge": "Production RAG",
+      "description": "Built contextual retrieval and agentic RAG pipelines using structured tool-calling, prompt engineering, and automated evaluation for IKAF and Benolix (Canadian startup).",
+      "tech": ["LangGraph", "Agentic RAG", "Tool Calling", "Vector Search"],
+      "github": "https://github.com/MHmi1/Agentic_RAG_IKAF_prj",
+      "live": ""
+    },
+    {
+      "title": "Real-Time Russian Telephony Voice Agent",
+      "category": "Speech & Vision",
+      "badge": "Live Telephony",
+      "description": "Engineered a low-latency real-time voice agent orchestrating ASR, LLM reasoning, and TTS modules over LiveKit and a SIP trunk with fine-tuned telephony models.",
+      "tech": ["LiveKit", "SIP Trunk", "ASR / TTS", "Real-Time Voice AI"],
+      "github": "",
+      "live": "https://sunlife.estate/"
+    },
+    {
+      "title": "Brain MRI Multiple Sclerosis Lesion Segmentation",
+      "category": "Speech & Vision",
+      "badge": "B.Sc. Thesis · 19.9/20",
+      "description": "Designed a U-Net++ deep segmentation architecture to detect and delineate multiple sclerosis lesions in brain MRI scans at Bu-Ali Sina University's RIV Lab.",
+      "tech": ["PyTorch", "U-Net++", "Medical Imaging", "Brain MRI"],
+      "github": "https://github.com/MHmi1/MS_Segmentaion_DNN",
+      "live": ""
+    },
+    {
+      "title": "Multilingual LLM & NLU Fine-Tuning Suite",
+      "category": "NLP & LLMs",
+      "badge": "Graduate Research",
+      "description": "Fine-tuned BERT, RoBERTa, LLaMA 3.2, and GPT-2 across English, Turkish, and Persian for intent detection, slot filling, sequence prediction, RAG, and multi-turn dialogue.",
+      "tech": ["LLaMA 3.2", "BERT / RoBERTa", "Hugging Face", "PyTorch"],
+      "github": "https://github.com/MHmi1/NLU_assignments_AUT",
+      "live": ""
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": ["Python", "SQL", "C / C++", "MATLAB"]
+    },
+    {
+      "group": "ML & Deep Learning",
+      "items": ["PyTorch", "TensorFlow", "Hugging Face", "scikit-learn", "OpenCV", "NumPy / Pandas"]
+    },
+    {
+      "group": "NLP & Generative AI",
+      "items": ["LLM Fine-Tuning", "Agentic Workflows", "LangGraph", "Contextual RAG", "LLM-as-a-Judge", "Guardrails"]
+    },
+    {
+      "group": "Speech & Multimodal",
+      "items": ["Contextual ASR", "TTS", "Keyword Spotting", "VLMs & OCR", "LiveKit / SIP", "Medical Segmentation"]
+    },
+    {
+      "group": "MLOps & Databases",
+      "items": ["FastAPI", "Docker", "Triton", "MLflow", "Qdrant", "Elasticsearch", "PostgreSQL", "Neo4j", "AWS"]
+    }
+  ]
+}

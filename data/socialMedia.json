@@ -1,34 +1,32 @@
 {
-    "socialMedias": [
-        {
-            "alt": "mail",
-            "image": "/images/socialMedia/mail.svg",
-            "link": "mailto:hm2100mh@gmail.com"
-        },
-        {
-            "alt": "googleScholar",
-            "image": "/images/socialMedia/googleScholar.svg",
-            "link": "https://scholar.google.com/citations?user=oesQCGUAAAAJ&hl=en"
-        },
-        {
-            "alt": "X",
-            "image": "/images/socialMedia/X.svg",
-            "link": "https://x.com/"
-        },
-        {
-            "alt": "LinkedIn",
-            "image": "/images/socialMedia/linkedin.svg",
-            "link": "https://www.linkedin.com/in/mohsen-hami"
-        },
-        {
-            "alt": "github",
-            "image": "/images/socialMedia/github.svg",
-            "link": "https://github.com/mhmi1"
-        },
-        {
-            "alt": "cv",
-            "image": "/images/socialMedia/cv.svg",
-            "link": "/CV/final-Mohsen Hami - CV - 2025 -v2.pdf"
-        }
-    ]
+  "email": "Mohsen.hamiii@gmail.com",
+  "location": "Istanbul, Türkiye",
+  "cv": "/CV/Mohsen_Hami_CV_Dec2026_v3.pdf",
+  "socialMedias": [
+    {
+      "key": "email",
+      "label": "Email",
+      "link": "mailto:Mohsen.hamiii@gmail.com"
+    },
+    {
+      "key": "scholar",
+      "label": "Google Scholar",
+      "link": "https://scholar.google.com/citations?hl=en&user=oesQCGUAAAAJ"
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "link": "https://github.com/MHmi1"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "link": "https://www.linkedin.com/in/mohsen-hami/"
+    },
+    {
+      "key": "cv",
+      "label": "CV (PDF)",
+      "link": "/CV/Mohsen_Hami_CV_Dec2026_v3.pdf"
+    }
+  ]
 }

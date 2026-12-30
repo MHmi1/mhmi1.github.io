@@ -27,13 +27,13 @@ export default function TalksPresentations({ items = [] }) {
                   href={talk.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block aspect-[16/9] rounded-[4px] overflow-hidden border border-rule-strong dark:border-rule-darkStrong bg-obsidian mb-4"
+                  className="block aspect-[2/1] rounded-[4px] overflow-hidden border border-rule-strong dark:border-rule-darkStrong bg-[#F8FAFC] p-1 mb-4"
                 >
                   <img
                     src={talk.image}
                     alt={talk.title}
                     loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                    className="w-full h-full object-contain group-hover:scale-[1.015] transition-transform duration-300"
                   />
                 </a>
 
